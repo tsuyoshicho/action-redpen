@@ -4,7 +4,7 @@ FROM eclipse-temurin:25.0.5.1_2-jre-alpine@sha256:69c2a26e9894016e274c880fa54295
 ENV REDPEN_VERSION=1.10.4
 
 # reviewdog
-ENV REVIEWDOG_VERSION=v0.21.2
+ENV REVIEWDOG_VERSION=v0.21.3
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache git jq wget && \
